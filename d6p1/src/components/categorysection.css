@@ -1,0 +1,33 @@
+.category-section {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+}
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.category-card {
+  text-align: center;
+}
+
+.category-card img {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.category-card p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #555;
+}

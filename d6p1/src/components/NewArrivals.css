@@ -1,0 +1,38 @@
+.new-arrivals {
+  padding: 40px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #333;
+}
+
+.brand-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand-card {
+  width: 200px;
+  text-align: center;
+}
+
+.brand-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.brand-card h3 {
+  margin: 10px 0 5px;
+  font-size: 20px;
+}
+
+.brand-card p {
+  font-size: 14px;
+  color: #666;
+}

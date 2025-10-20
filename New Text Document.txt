@@ -1,0 +1,89 @@
+⚛️ 2. React Fundamentals
+These are the building blocks of every React project:
+What is React and why use it?
+React project setup (using Vite or Create React App)
+Components
+Function components
+Props (passing data)
+JSX syntax and rules
+Rendering lists (using .map())
+Conditional rendering (&&, ternary, if-else)
+Event handling (onClick, onChange, etc.)
+useState Hook (state management)
+useEffect Hook (side effects)
+useRef Hook (DOM references)
+Controlled vs Uncontrolled components
+Forms and form handling
+Fragment, Key, and Reconciliation concept
+
+🧠 3. Intermediate React Concepts
+These topics make your apps more dynamic and maintainable:
+Component composition and reusability
+Prop drilling and how to avoid it
+Lifting state up
+useContext Hook (global state)
+Custom hooks
+useReducer Hook (advanced state management)
+React Router (navigation between pages)
+useParams
+useNavigate
+useLocation
+Error boundaries
+Lazy loading and code splitting
+Conditional rendering using short-circuit logic
+Controlled input forms (complex forms)
+useMemo and useCallback Hooks (performance optimization)
+
+🧰 4. Advanced React Topics
+These prepare you for professional, large-scale apps:
+State management libraries:
+Redux Toolkit (modern Redux)
+Zustand or Jotai (lightweight alternatives)
+React Query / TanStack Query (for API data fetching)
+React Performance Optimization
+Memoization
+Virtualization
+Suspense
+Context API vs Redux comparison
+Higher Order Components (HOC)
+Render Props
+Portals (modals, popups)
+Error boundaries (try/catch in components)
+React Profiler (performance debugging)
+Refs and forwardRef
+StrictMode
+Optimizing Re-renders
+
+🌐 5. API Integration and Backend Communication
+Fetch API or Axios
+Handling GET, POST, PUT, DELETE
+Loading and error states
+Authentication (login/logout flows)
+JWT handling in React
+Using useEffect for API calls
+Custom hooks for API logic
+Infinite scrolling and pagination
+
+🎨 6. Styling in React
+CSS Modules
+Styled Components
+Tailwind CSS
+Emotion / Chakra UI / MUI
+Conditional styling
+Responsive design with CSS-in-JS
+
+🧩 7. Project Structure & Best Practices
+Folder structure for scalability
+Reusable component patterns
+Environment variables (.env)
+Component naming conventions
+Separation of concerns (UI vs logic)
+File organization (pages, components, hooks, context, utils)
+
+
+🚀 9. Deployment and Optimization
+Build and deploy (Vercel / Netlify / Firebase / GitHub Pages)
+Environment variables in production
+Code splitting and lazy loading
+Performance monitoring
+PWA (Progressive Web App) basics

@@ -1,0 +1,45 @@
+.banner-cards {
+  display: flex;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.banner-card {
+  position: relative;
+  flex: 1;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-content {
+  text-align: center;
+  background: rgba(0,0,0,0.4);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.banner-content h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.banner-content h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.shop-btn {
+  background-color: #ff6f61;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
